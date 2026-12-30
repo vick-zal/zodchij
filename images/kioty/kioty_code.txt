@@ -1,0 +1,45 @@
+﻿    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_3__thb_km1.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_3__thb_km12-1.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_3__thb_km5.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_4__thb_km12-3.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_4__thb_km2.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_4__thb_km7.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_5__thb_km10.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_5__thb_km13.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_5__thb_km8.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_6__thb_km4.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_6__thb_km9.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_7__thb_km11.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_7__thb_km3.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_8__thb_km12-2.jpg" alt="Киоты" title="Киоты">
+    </div>
+    <div class="gallery-item" data-title="Киоты">
+        <img src="images/kioty/imgi_8__thb_km6.jpg" alt="Киоты" title="Киоты">
+    </div>
